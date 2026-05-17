@@ -21,7 +21,7 @@ export function FaqSection() {
           </p>
         </div>
 
-        <Accordion type="single" className="w-full bg-white rounded-2xl border border-slate-200 shadow-sm px-6 py-2">
+        <Accordion className="w-full bg-white rounded-2xl border border-slate-200 shadow-sm px-6 py-2">
           <AccordionItem value="item-1">
             <AccordionTrigger className="text-left font-semibold text-slate-900 text-lg py-6">
               Do you outsource development?

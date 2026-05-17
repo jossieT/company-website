@@ -66,7 +66,7 @@ export function OpenRoles() {
           </p>
         </div>
 
-        <Accordion type="single" className="w-full bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm space-y-4">
+        <Accordion className="w-full bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm space-y-4">
           {roles.map((role) => (
             <AccordionItem key={role.id} value={role.id} className="bg-white rounded-xl border border-slate-100 px-6 py-2 shadow-sm">
               <AccordionTrigger className="text-left font-bold text-slate-900 text-lg py-5">
